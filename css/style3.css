@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #000000;
+    padding: 10px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor{
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Espacio negro grueso entre las secciones horizontales */
+    background-color: #000000;
+}
+
+.seccion{
+    background-color: #fcfc00; /* Amarillo intenso idéntico a la imagen */
+    border: 4px solid #000000; /* Bordes internos negros */
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.seccion-1 {
+    justify-content: center;
+    padding-left: 60px;
+    height: 70px;
+    h1{
+        color: #2b2bff;
+        font-size: 1.4rem;
+        height: 40px;
+    }
+}
+
+.seccion-2 {
+    padding: 0; /* Quitamos padding para que el banner ocupe todo el espacio */
+    height: 140px; 
+    overflow: hidden;
+    img{
+        width: 100%;
+        height: 100%;
+    }
+}
+
+.seccion-3 {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-height: 180px; 
+}
+
+.titulo{
+    color: #333333;
+    font-size: 3.5rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.contenido{
+    color: #555;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.seccion-4 {
+    align-items: center; /* Centrado verticalmente ahora que es más bajo */
+    padding: 20px 30px;
+    height: 95px;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.label{
+    color: #006600; /* Verde oscuro "menu:" */
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-right: 15px;
+    line-height: 1;
+}
+
+.contenido-menu{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.link{
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Espacio horizontal entre páginas */
+    color: #006600;
+    font-size: 1.2rem;
+    font-weight: bold;
+    a{
+        color: #006600;
+        text-decoration: none;
+        transition: color 0.2s ease;
+    }
+    a:hover{
+        color: #2b2bff;
+        text-decoration: underline;
+    }
+}
